@@ -1,0 +1,8 @@
+{
+  "name": "DY Calculator",
+  "description": "100% offline-first scientific and symbolic calculator with matrices, unit conversion, base-N, and custom themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
